@@ -18,7 +18,7 @@
 
 I'm **Edwaldo Utama** — you can call me **Edo**. A **Senior Full-Stack Software Engineer** with **7+ years** of experience building scalable web applications, backend systems, and cloud-native platforms, with a strong focus on **Backend & Platform Engineering**.
 
-- 🔭 Currently a **Senior Software Engineer** at **PT. Digital Rox Indonesia**
+- 🔭 Currently a **Senior Software Engineer** at **attherate.ai**
 - 🧠 I turn complex problems into simple, scalable solutions with real user & business impact
 - 🛠️ Comfortable across the whole stack — frontend, backend, and infrastructure
 - 🌱 Always learning, always shipping — feel free to ask me anything!
